@@ -1515,23 +1515,90 @@ export default function Home() {
 
                 {/* Informações úteis - Micro benefícios */}
                 <motion.div
-                  style={{ display: "flex", flexWrap: "wrap", gap: "16px", marginTop: "-8px", marginBottom: "8px" }}
+                  style={{ display: "flex", flexWrap: "wrap", gap: "10px", marginTop: "12px", marginBottom: "20px" }}
                   initial={{ opacity: 0, y: 15 }}
                   whileInView={{ opacity: 1, y: 0 }}
                   viewport={{ once: true, margin: "-100px" }}
                   transition={{ duration: 0.6, delay: 0.1, ease: [0.25, 1, 0.5, 1] }}
                 >
-                  <div style={{ display: "flex", alignItems: "center", gap: "6px", fontSize: "14px", fontWeight: 600, color: "var(--token-11b30af8-ab90-4da4-b47d-93634e8a5bbe)" }}>
-                    <span style={{ fontSize: "16px" }}>⚡</span> Treinos de 5 min
+                  <div
+                    style={{
+                      display: "flex",
+                      alignItems: "center",
+                      gap: "6px",
+                      fontSize: "13px",
+                      fontWeight: 600,
+                      color: "var(--token-11b30af8-ab90-4da4-b47d-93634e8a5bbe)",
+                      backgroundColor: "rgba(16, 18, 46, 0.05)",
+                      border: "1px solid rgba(16, 18, 46, 0.08)",
+                      padding: "6px 12px",
+                      borderRadius: "100px",
+                    }}
+                  >
+                    <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" style={{ flexShrink: 0 }}>
+                      <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/>
+                    </svg>
+                    <span>Treinos de 5 min</span>
                   </div>
-                  <div style={{ display: "flex", alignItems: "center", gap: "6px", fontSize: "14px", fontWeight: 600, color: "var(--token-11b30af8-ab90-4da4-b47d-93634e8a5bbe)" }}>
-                    <span style={{ fontSize: "16px" }}>🧠</span> Neurociência aplicada
+                  <div
+                    style={{
+                      display: "flex",
+                      alignItems: "center",
+                      gap: "6px",
+                      fontSize: "13px",
+                      fontWeight: 600,
+                      color: "var(--token-11b30af8-ab90-4da4-b47d-93634e8a5bbe)",
+                      backgroundColor: "rgba(16, 18, 46, 0.05)",
+                      border: "1px solid rgba(16, 18, 46, 0.08)",
+                      padding: "6px 12px",
+                      borderRadius: "100px",
+                    }}
+                  >
+                    <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" style={{ flexShrink: 0 }}>
+                      <path d="M9.5 2A2.5 2.5 0 0 1 12 4.5v15a2.5 2.5 0 0 1-4.96-.44 2.5 2.5 0 0 1 0-3.12 3 3 0 0 1 0-4.88 2.5 2.5 0 0 1 0-3.12A2.5 2.5 0 0 1 9.5 2z"/>
+                      <path d="M14.5 2A2.5 2.5 0 0 0 12 4.5v15a2.5 2.5 0 0 0 4.96-.44 2.5 2.5 0 0 0 0-3.12 3 3 0 0 0 0-4.88 2.5 2.5 0 0 0 0-3.12A2.5 2.5 0 0 0 14.5 2z"/>
+                    </svg>
+                    <span>Neurociência aplicada</span>
                   </div>
-                  <div style={{ display: "flex", alignItems: "center", gap: "6px", fontSize: "14px", fontWeight: 600, color: "var(--token-11b30af8-ab90-4da4-b47d-93634e8a5bbe)" }}>
-                    <span style={{ fontSize: "16px" }}>✨</span> 100% sem anúncios
+                  <div
+                    style={{
+                      display: "flex",
+                      alignItems: "center",
+                      gap: "6px",
+                      fontSize: "13px",
+                      fontWeight: 600,
+                      color: "var(--token-11b30af8-ab90-4da4-b47d-93634e8a5bbe)",
+                      backgroundColor: "rgba(16, 18, 46, 0.05)",
+                      border: "1px solid rgba(16, 18, 46, 0.08)",
+                      padding: "6px 12px",
+                      borderRadius: "100px",
+                    }}
+                  >
+                    <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" style={{ flexShrink: 0 }}>
+                      <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                      <path d="m9 11 2 2 4-4"/>
+                    </svg>
+                    <span>100% sem anúncios</span>
                   </div>
-                  <div style={{ display: "flex", alignItems: "center", gap: "6px", fontSize: "14px", fontWeight: 600, color: "var(--token-11b30af8-ab90-4da4-b47d-93634e8a5bbe)" }}>
-                    <span style={{ fontSize: "16px" }}>📱</span> iOS & Android
+                  <div
+                    style={{
+                      display: "flex",
+                      alignItems: "center",
+                      gap: "6px",
+                      fontSize: "13px",
+                      fontWeight: 600,
+                      color: "var(--token-11b30af8-ab90-4da4-b47d-93634e8a5bbe)",
+                      backgroundColor: "rgba(16, 18, 46, 0.05)",
+                      border: "1px solid rgba(16, 18, 46, 0.08)",
+                      padding: "6px 12px",
+                      borderRadius: "100px",
+                    }}
+                  >
+                    <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" style={{ flexShrink: 0 }}>
+                      <rect x="5" y="2" width="14" height="20" rx="2" ry="2"/>
+                      <line x1="12" y1="18" x2="12.01" y2="18"/>
+                    </svg>
+                    <span>iOS & Android</span>
                   </div>
                 </motion.div>
 
