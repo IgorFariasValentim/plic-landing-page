@@ -16,11 +16,13 @@ export default function Home() {
         data-framer-page-optimized-at="2026-07-09T11:52:26.663Z"
         data-framer-ssr-released-at="2026-07-09T11:01:58.605Z"
         id="main"
+        suppressHydrationWarning={true}
       >
         <div
           className="framer-WM9zI framer-m3kly framer-37XKS framer-LpjFD framer-XRYw4 framer-72rtr7"
           data-framer-root=""
           style={{ minHeight: "100vh", width: "auto" } as React.CSSProperties}
+          suppressHydrationWarning={true}
         >
           {/* NAVBAR */}
           <nav
@@ -29,7 +31,20 @@ export default function Home() {
             style={{
               left: "50%",
               transform: "translateX(-50%)",
-              width: "fit-content",
+              width: "min(100% - 32px, 800px)",
+              display: "flex",
+              justifyContent: "space-between",
+              alignItems: "center",
+              height: "56px",
+              padding: "0 20px",
+              borderRadius: "999px",
+              backgroundColor: "rgba(250, 248, 244, 0.85)",
+              backdropFilter: "blur(12px)",
+              border: "1px solid rgba(16, 18, 46, 0.08)",
+              boxShadow: "0 4px 20px rgba(16, 18, 46, 0.04)",
+              position: "fixed",
+              top: "16px",
+              zIndex: 999,
             } as React.CSSProperties}
           >
             <a
@@ -37,6 +52,7 @@ export default function Home() {
               data-framer-name="Logo"
               data-framer-page-link-current="true"
               href="#"
+              style={{ display: "flex", alignItems: "center", gap: "8px", flexShrink: 0 } as React.CSSProperties}
             >
               <svg className="framer-t9b6j framer-wr5qgj" role="presentation" viewBox="0 0 24 24">
                 <use href="#3408069395" />
@@ -58,25 +74,38 @@ export default function Home() {
                 </p>
               </div>
             </a>
-            <div className="framer-k3ow7y-container">
+
+            {/* Middle links (hidden on mobile, centered on desktop) */}
+            <div className="hidden sm:flex" style={{ display: "flex", gap: "24px", alignItems: "center" } as React.CSSProperties}>
+              <a href="#treinos" style={{ fontSize: "14px", fontWeight: 600, color: "var(--token-11b30af8-ab90-4da4-b47d-93634e8a5bbe)", textDecoration: "none", opacity: 0.8 }} className="hover:opacity-100 transition-opacity">Treinos</a>
+              <a href="#pratica" style={{ fontSize: "14px", fontWeight: 600, color: "var(--token-11b30af8-ab90-4da4-b47d-93634e8a5bbe)", textDecoration: "none", opacity: 0.8 }} className="hover:opacity-100 transition-opacity">Na prática</a>
+              <a href="#faq" style={{ fontSize: "14px", fontWeight: 600, color: "var(--token-11b30af8-ab90-4da4-b47d-93634e8a5bbe)", textDecoration: "none", opacity: 0.8 }} className="hover:opacity-100 transition-opacity">Dúvidas</a>
+            </div>
+
+            <div className="framer-k3ow7y-container" style={{ margin: 0, flexShrink: 0 } as React.CSSProperties}>
               <a
                 className="framer-mJpbt framer-84n2cm framer-v-84n2cm framer-kaypvo"
-                data-framer-name="Mint"
+                data-framer-name="Navy"
                 data-reset="button"
                 href="#download"
                 style={{
-                  backgroundColor: "var(--token-d83de2d7-fb34-4d7b-ae99-a8764e9c0184)",
+                  backgroundColor: "var(--token-11b30af8-ab90-4da4-b47d-93634e8a5bbe)",
                   borderBottomLeftRadius: "999px",
                   borderBottomRightRadius: "999px",
                   borderTopLeftRadius: "999px",
                   borderTopRightRadius: "999px",
+                  padding: "8px 16px",
+                  display: "flex",
+                  alignItems: "center",
+                  justifyContent: "center",
+                  textDecoration: "none",
                 } as React.CSSProperties}
               >
                 <div
                   className="framer-1f9gka"
                   data-framer-component-type="RichTextContainer"
                   style={{
-                    "--extracted-r6o4lv": "var(--token-11b30af8-ab90-4da4-b47d-93634e8a5bbe)",
+                    "--extracted-r6o4lv": "#FAF8F4",
                     transform: "none",
                   } as React.CSSProperties}
                 >
@@ -85,14 +114,13 @@ export default function Home() {
                     dir="auto"
                     style={{
                       "--font-selector": "SW50ZXItU2VtaUJvbGQ=",
-                      "--framer-font-size": "14px",
+                      "--framer-font-size": "13px",
                       "--framer-font-weight": 600,
                       "--framer-line-height": "1em",
-                      "--framer-text-color":
-                        "var(--extracted-r6o4lv, var(--token-11b30af8-ab90-4da4-b47d-93634e8a5bbe))",
+                      "--framer-text-color": "#FAF8F4",
                     } as React.CSSProperties}
                   >
-                    Baixe o app
+                    Começar agora
                   </p>
                 </div>
               </a>
@@ -101,6 +129,37 @@ export default function Home() {
 
           {/* S1 HERO */}
           <section className="framer-18gpppf" data-framer-name="S1 Hero">
+            <motion.div
+              className="flex justify-center"
+              initial={{ opacity: 0, scale: 0.9 }}
+              animate={{ opacity: 1, scale: 1 }}
+              transition={{ duration: 0.5, ease: "easeOut" }}
+              style={{
+                display: "flex",
+                justifyContent: "center",
+                width: "100%",
+                marginBottom: "20px",
+                zIndex: 2,
+              } as React.CSSProperties}
+            >
+              <span
+                style={{
+                  display: "inline-flex",
+                  alignItems: "center",
+                  gap: "6px",
+                  padding: "6px 12px",
+                  borderRadius: "100px",
+                  fontSize: "13px",
+                  fontWeight: 600,
+                  backgroundColor: "rgba(110, 44, 244, 0.08)",
+                  border: "1px solid rgba(110, 44, 244, 0.15)",
+                  color: "#6e2cf4",
+                }}
+              >
+                ⚡ feito por quem quer focar e evoluir
+              </span>
+            </motion.div>
+
             <motion.div
               className="framer-10fe2ya"
               data-framer-component-type="RichTextContainer"
@@ -1495,8 +1554,24 @@ export default function Home() {
           <FAQ />
 
           {/* S7 MEGA CTA */}
-          <section className="framer-1vzk6aq" data-framer-name="S7 Mega CTA" id="download" style={{ paddingBottom: "48px" } as React.CSSProperties}>
-            <div className="framer-1lbabb5" style={{ maxWidth: "100%", paddingLeft: "5%", paddingRight: "5%", gap: "40px" } as React.CSSProperties}>
+          <section
+            className="framer-1vzk6aq"
+            data-framer-name="S7 Mega CTA"
+            id="download"
+            style={{
+              paddingBottom: "64px",
+              backgroundColor: "var(--token-11b30af8-ab90-4da4-b47d-93634e8a5bbe)",
+            } as React.CSSProperties}
+          >
+            <div
+              className="framer-1lbabb5"
+              style={{
+                maxWidth: "100%",
+                paddingLeft: "5%",
+                paddingRight: "5%",
+                gap: "40px",
+              } as React.CSSProperties}
+            >
               <div className="framer-8fj9js">
                 <motion.div
                   className="framer-1lluw6d"
@@ -1506,10 +1581,19 @@ export default function Home() {
                   viewport={{ once: true, margin: "-100px" }}
                   transition={{ duration: 0.6, ease: [0.25, 1, 0.5, 1] }}
                 >
-                  <h2 className="framer-text framer-styles-preset-hs9tex" data-styles-preset="yt62Ha1Su" dir="auto">
+                  <h2
+                    className="framer-text framer-styles-preset-hs9tex"
+                    data-styles-preset="yt62Ha1Su"
+                    dir="auto"
+                    style={{
+                      color: "#FAF8F4",
+                    } as React.CSSProperties}
+                  >
                     Comece a treinar hoje.
                     <br className="framer-text" />
-                    Veja até onde seu foco chega.
+                    <span style={{ color: "var(--token-d83de2d7-fb34-4d7b-ae99-a8764e9c0184)" }}>
+                      Veja até onde seu foco chega.
+                    </span>
                   </h2>
                 </motion.div>
 
@@ -1528,14 +1612,14 @@ export default function Home() {
                       gap: "6px",
                       fontSize: "13px",
                       fontWeight: 600,
-                      color: "var(--token-11b30af8-ab90-4da4-b47d-93634e8a5bbe)",
-                      backgroundColor: "rgba(16, 18, 46, 0.05)",
-                      border: "1px solid rgba(16, 18, 46, 0.08)",
+                      color: "#FAF8F4",
+                      backgroundColor: "rgba(250, 248, 244, 0.08)",
+                      border: "1px solid rgba(250, 248, 244, 0.12)",
                       padding: "6px 12px",
                       borderRadius: "100px",
                     }}
                   >
-                    <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" style={{ flexShrink: 0 }}>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="var(--token-d83de2d7-fb34-4d7b-ae99-a8764e9c0184)" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" style={{ flexShrink: 0 }}>
                       <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/>
                     </svg>
                     <span>Treinos de 5 min</span>
@@ -1547,14 +1631,14 @@ export default function Home() {
                       gap: "6px",
                       fontSize: "13px",
                       fontWeight: 600,
-                      color: "var(--token-11b30af8-ab90-4da4-b47d-93634e8a5bbe)",
-                      backgroundColor: "rgba(16, 18, 46, 0.05)",
-                      border: "1px solid rgba(16, 18, 46, 0.08)",
+                      color: "#FAF8F4",
+                      backgroundColor: "rgba(250, 248, 244, 0.08)",
+                      border: "1px solid rgba(250, 248, 244, 0.12)",
                       padding: "6px 12px",
                       borderRadius: "100px",
                     }}
                   >
-                    <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" style={{ flexShrink: 0 }}>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="var(--token-d83de2d7-fb34-4d7b-ae99-a8764e9c0184)" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" style={{ flexShrink: 0 }}>
                       <path d="M9.5 2A2.5 2.5 0 0 1 12 4.5v15a2.5 2.5 0 0 1-4.96-.44 2.5 2.5 0 0 1 0-3.12 3 3 0 0 1 0-4.88 2.5 2.5 0 0 1 0-3.12A2.5 2.5 0 0 1 9.5 2z"/>
                       <path d="M14.5 2A2.5 2.5 0 0 0 12 4.5v15a2.5 2.5 0 0 0 4.96-.44 2.5 2.5 0 0 0 0-3.12 3 3 0 0 0 0-4.88 2.5 2.5 0 0 0 0-3.12A2.5 2.5 0 0 0 14.5 2z"/>
                     </svg>
@@ -1567,14 +1651,14 @@ export default function Home() {
                       gap: "6px",
                       fontSize: "13px",
                       fontWeight: 600,
-                      color: "var(--token-11b30af8-ab90-4da4-b47d-93634e8a5bbe)",
-                      backgroundColor: "rgba(16, 18, 46, 0.05)",
-                      border: "1px solid rgba(16, 18, 46, 0.08)",
+                      color: "#FAF8F4",
+                      backgroundColor: "rgba(250, 248, 244, 0.08)",
+                      border: "1px solid rgba(250, 248, 244, 0.12)",
                       padding: "6px 12px",
                       borderRadius: "100px",
                     }}
                   >
-                    <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" style={{ flexShrink: 0 }}>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="var(--token-d83de2d7-fb34-4d7b-ae99-a8764e9c0184)" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" style={{ flexShrink: 0 }}>
                       <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
                       <path d="m9 11 2 2 4-4"/>
                     </svg>
@@ -1587,14 +1671,14 @@ export default function Home() {
                       gap: "6px",
                       fontSize: "13px",
                       fontWeight: 600,
-                      color: "var(--token-11b30af8-ab90-4da4-b47d-93634e8a5bbe)",
-                      backgroundColor: "rgba(16, 18, 46, 0.05)",
-                      border: "1px solid rgba(16, 18, 46, 0.08)",
+                      color: "#FAF8F4",
+                      backgroundColor: "rgba(250, 248, 244, 0.08)",
+                      border: "1px solid rgba(250, 248, 244, 0.12)",
                       padding: "6px 12px",
                       borderRadius: "100px",
                     }}
                   >
-                    <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" style={{ flexShrink: 0 }}>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="var(--token-d83de2d7-fb34-4d7b-ae99-a8764e9c0184)" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" style={{ flexShrink: 0 }}>
                       <rect x="5" y="2" width="14" height="20" rx="2" ry="2"/>
                       <line x1="12" y1="18" x2="12.01" y2="18"/>
                     </svg>
@@ -1615,7 +1699,7 @@ export default function Home() {
                     data-reset="button"
                     href="#download"
                     style={{
-                      backgroundColor: "var(--token-11b30af8-ab90-4da4-b47d-93634e8a5bbe)",
+                      backgroundColor: "var(--token-d83de2d7-fb34-4d7b-ae99-a8764e9c0184)",
                       borderBottomLeftRadius: "999px",
                       borderBottomRightRadius: "999px",
                       borderTopLeftRadius: "999px",
@@ -1626,7 +1710,7 @@ export default function Home() {
                       className="framer-1f9gka"
                       data-framer-component-type="RichTextContainer"
                       style={{
-                        "--extracted-r6o4lv": "var(--token-d83de2d7-fb34-4d7b-ae99-a8764e9c0184)",
+                        "--extracted-r6o4lv": "var(--token-11b30af8-ab90-4da4-b47d-93634e8a5bbe)",
                         transform: "none",
                       } as React.CSSProperties}
                     >
@@ -1638,8 +1722,7 @@ export default function Home() {
                           "--framer-font-size": "14px",
                           "--framer-font-weight": 600,
                           "--framer-line-height": "1em",
-                          "--framer-text-color":
-                            "var(--extracted-r6o4lv, var(--token-d83de2d7-fb34-4d7b-ae99-a8764e9c0184))",
+                          "--framer-text-color": "var(--token-11b30af8-ab90-4da4-b47d-93634e8a5bbe)",
                         } as React.CSSProperties}
                       >
                         Baixe o app
@@ -1651,13 +1734,26 @@ export default function Home() {
               <motion.div
                 className="framer-10f654o"
                 data-framer-name="QR Code"
-                style={{ marginLeft: "auto" } as React.CSSProperties}
+                style={{ marginLeft: "auto", color: "#FAF8F4" } as React.CSSProperties}
                 initial={{ opacity: 0, scale: 0.8, x: 50 }}
                 whileInView={{ opacity: 1, scale: 1, x: 0 }}
                 viewport={{ once: true, margin: "-100px" }}
                 transition={{ duration: 0.6, type: "spring", stiffness: 80, damping: 12, delay: 0.35 }}
               >
-                <svg className="framer-6X4Mm framer-oy323j" role="presentation" viewBox="0 0 24 24">
+                <svg
+                  className="framer-6X4Mm framer-oy323j"
+                  role="presentation"
+                  viewBox="0 0 24 24"
+                  style={{
+                    width: "120px",
+                    height: "120px",
+                    "--1m973uw": "#FAF8F4",
+                    "--js9iwy": "1.5",
+                    stroke: "#FAF8F4",
+                    fill: "none",
+                    display: "block",
+                  } as React.CSSProperties}
+                >
                   <use href="#4255951704" />
                 </svg>
                 <div className="framer-13xa6d" data-framer-component-type="RichTextContainer" style={{ transform: "none" }}>
@@ -1669,7 +1765,7 @@ export default function Home() {
                       "--framer-font-size": "12px",
                       "--framer-font-weight": 500,
                       "--framer-line-height": "1em",
-                      "--framer-text-color": "var(--token-11b30af8-ab90-4da4-b47d-93634e8a5bbe)",
+                      "--framer-text-color": "#FAF8F4",
                     } as React.CSSProperties}
                   >
                     aponte a câmera
@@ -1684,40 +1780,37 @@ export default function Home() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.6, ease: [0.44, 0, 0.56, 1] }}
+              style={{
+                width: "100%",
+                display: "flex",
+                justifyContent: "center",
+                alignItems: "center",
+                pointerEvents: "none",
+                userSelect: "none",
+                position: "absolute",
+                bottom: "0",
+                left: "50%",
+                transform: "translateX(-50%)",
+                height: "auto",
+                overflow: "visible",
+              } as React.CSSProperties}
             >
-              <svg
-                className="framer-cb70up"
-                data-framer-component-type="RichTextContainer"
-                viewBox="0 0 27.48 16"
+              <span
                 style={{
-                  left: "50%",
-                  transform: "translateX(-50%)",
-                  overflow: "visible",
+                  fontFamily: '"Inter", sans-serif',
+                  fontWeight: 800,
+                  fontSize: "clamp(80px, 20vw, 280px)",
+                  letterSpacing: "-0.05em",
+                  lineHeight: "0.8",
+                  color: "#FAF8F4",
+                  opacity: 0.08,
+                  textAlign: "center",
+                  display: "block",
+                  width: "100%",
                 } as React.CSSProperties}
               >
-                <foreignObject
-                  className="framer-fit-text"
-                  height="100%"
-                  width="100%"
-                  style={{ overflow: "visible", transformOrigin: "center center" }}
-                  transform="scale(1)"
-                >
-                  <p
-                    className="framer-text"
-                    dir="auto"
-                    style={{
-                      "--font-selector": "SW50ZXItRXh0cmFCb2xk",
-                      "--framer-font-weight": 800,
-                      "--framer-letter-spacing": "-0.03em",
-                      "--framer-line-height": "1em",
-                      "--framer-text-alignment": "center",
-                      "--framer-text-color": "#1CA97A",
-                    } as React.CSSProperties}
-                  >
-                    plic
-                  </p>
-                </foreignObject>
-              </svg>
+                plic
+              </span>
             </motion.div>
           </section>
 
@@ -1727,8 +1820,8 @@ export default function Home() {
             data-border="true"
             data-framer-name="Footer"
             style={{
-              backgroundColor: "var(--token-d83de2d7-fb34-4d7b-ae99-a8764e9c0184)",
-              borderTop: "1px solid rgba(16, 18, 46, 0.12)",
+              backgroundColor: "var(--token-11b30af8-ab90-4da4-b47d-93634e8a5bbe)",
+              borderTop: "1px solid rgba(250, 248, 244, 0.08)",
             } as React.CSSProperties}
           >
             <div className="framer-169g8kc">
@@ -1736,7 +1829,7 @@ export default function Home() {
                 className="framer-gFLMO framer-hkl5hd"
                 role="presentation"
                 viewBox="0 0 24 24"
-                style={{ fill: "rgba(16, 18, 46, 0.8)" } as React.CSSProperties}
+                style={{ fill: "rgba(250, 248, 244, 0.8)" } as React.CSSProperties}
               >
                 <use href="#3984941335" />
               </svg>
@@ -1750,7 +1843,7 @@ export default function Home() {
                     "--framer-font-weight": 500,
                     "--framer-line-height": "1.4em",
                     "--framer-text-alignment": "left",
-                    "--framer-text-color": "var(--token-11b30af8-ab90-4da4-b47d-93634e8a5bbe)",
+                    "--framer-text-color": "rgba(250, 248, 244, 0.7)",
                   } as React.CSSProperties}
                 >
                   Brasil | Português ▾ · © 2026 Plic · Termos de serviço · Política de privacidade
@@ -1766,7 +1859,7 @@ export default function Home() {
                   "--framer-font-size": "12px",
                   "--framer-font-weight": 500,
                   "--framer-line-height": "1.4em",
-                  "--framer-text-color": "var(--token-11b30af8-ab90-4da4-b47d-93634e8a5bbe)",
+                  "--framer-text-color": "rgba(250, 248, 244, 0.7)",
                 } as React.CSSProperties}
               >
                 feito para quem quer treinar a mente, blindar o foco e evoluir

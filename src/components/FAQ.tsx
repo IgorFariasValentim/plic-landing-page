@@ -38,7 +38,7 @@ export function FAQ() {
   };
 
   return (
-    <section className="framer-3lzwv1" data-framer-name="S6 FAQ">
+    <section className="framer-3lzwv1" data-framer-name="S6 FAQ" id="faq">
       <div className="framer-1mcf517">
         <div className="framer-o4eubo" data-framer-component-type="RichTextContainer" style={{ transform: "none" }}>
           <h2 className="framer-text" dir="auto" style={{
