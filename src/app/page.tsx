@@ -1745,10 +1745,12 @@ export default function Home() {
                   className="framer-text"
                   dir="auto"
                   style={{
+                    "--font-selector": "SW50ZXItTWVkaXVt",
                     "--framer-font-size": "12px",
-                    "--framer-line-height": "1em",
+                    "--framer-font-weight": 500,
+                    "--framer-line-height": "1.4em",
                     "--framer-text-alignment": "left",
-                    "--framer-text-color": "rgba(16, 18, 46, 0.7)",
+                    "--framer-text-color": "var(--token-11b30af8-ab90-4da4-b47d-93634e8a5bbe)",
                   } as React.CSSProperties}
                 >
                   Brasil | Português ▾ · © 2026 Plic · Termos de serviço · Política de privacidade
@@ -1760,9 +1762,11 @@ export default function Home() {
                 className="framer-text"
                 dir="auto"
                 style={{
+                  "--font-selector": "SW50ZXItTWVkaXVt",
                   "--framer-font-size": "12px",
-                  "--framer-line-height": "1em",
-                  "--framer-text-color": "rgba(16, 18, 46, 0.7)",
+                  "--framer-font-weight": 500,
+                  "--framer-line-height": "1.4em",
+                  "--framer-text-color": "var(--token-11b30af8-ab90-4da4-b47d-93634e8a5bbe)",
                 } as React.CSSProperties}
               >
                 feito para quem quer treinar a mente, blindar o foco e evoluir
