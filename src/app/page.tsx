@@ -23,7 +23,15 @@ export default function Home() {
           style={{ minHeight: "100vh", width: "auto" } as React.CSSProperties}
         >
           {/* NAVBAR */}
-          <nav className="framer-ujz5gr" data-framer-name="Navbar">
+          <nav
+            className="framer-ujz5gr"
+            data-framer-name="Navbar"
+            style={{
+              left: "50%",
+              transform: "translateX(-50%)",
+              width: "fit-content",
+            } as React.CSSProperties}
+          >
             <a
               className="framer-utfvlx framer-lux5qc"
               data-framer-name="Logo"
@@ -1149,9 +1157,140 @@ export default function Home() {
               </motion.div>
 
               {/* Orbs */}
-              <div className="framer-j7eu2c" data-framer-name="Orb Roxa" style={{ willChange: "transform", opacity: 1, transform: "none" } as React.CSSProperties}></div>
-              <div className="framer-1q61jxw" data-framer-name="Orb Menta" style={{ willChange: "transform", opacity: 1, transform: "none" } as React.CSSProperties}></div>
-              <div className="framer-8z1s0g" data-framer-name="Orb Roxa Pequena" style={{ willChange: "transform", opacity: 1, transform: "none" } as React.CSSProperties}></div>
+              {/* Orb Roxa */}
+              <motion.div
+                className="framer-j7eu2c"
+                style={{
+                  willChange: "transform",
+                  background: "none",
+                } as React.CSSProperties}
+                initial={{ x: -250, y: 150, scale: 0.1, opacity: 0 }}
+                whileInView={{ x: 0, y: 0, scale: 1, opacity: 1 }}
+                viewport={{ once: true, margin: "-50px" }}
+                transition={{
+                  type: "spring",
+                  stiffness: 60,
+                  damping: 12,
+                  mass: 1.1,
+                  delay: 0.15,
+                }}
+              >
+                <motion.div
+                  style={{
+                    width: "100%",
+                    height: "100%",
+                    borderRadius: "inherit",
+                    background: "radial-gradient(50% 50% at 35% 30%, #9d6bff 0%, #6e2cf4 70%)",
+                    cursor: "pointer",
+                    boxShadow: "0 10px 25px rgba(110, 44, 244, 0.3)",
+                  }}
+                  animate={{
+                    y: [0, -12, 0],
+                  }}
+                  transition={{
+                    y: {
+                      repeat: Infinity,
+                      duration: 4,
+                      ease: "easeInOut",
+                    },
+                  }}
+                  whileHover={{
+                    scale: 1.15,
+                    filter: "brightness(1.1)",
+                    boxShadow: "0 15px 30px rgba(110, 44, 244, 0.5)",
+                  }}
+                />
+              </motion.div>
+
+              {/* Orb Menta */}
+              <motion.div
+                className="framer-1q61jxw"
+                style={{
+                  willChange: "transform",
+                  background: "none",
+                } as React.CSSProperties}
+                initial={{ x: 30, y: 250, scale: 0.1, opacity: 0 }}
+                whileInView={{ x: 0, y: 0, scale: 1, opacity: 1 }}
+                viewport={{ once: true, margin: "-50px" }}
+                transition={{
+                  type: "spring",
+                  stiffness: 70,
+                  damping: 10,
+                  mass: 0.8,
+                  delay: 0.3,
+                }}
+              >
+                <motion.div
+                  style={{
+                    width: "100%",
+                    height: "100%",
+                    borderRadius: "inherit",
+                    background: "radial-gradient(50% 50% at 35% 30%, #8ff7d4 0%, #3befb0 70%)",
+                    cursor: "pointer",
+                    boxShadow: "0 8px 20px rgba(59, 239, 176, 0.3)",
+                  }}
+                  animate={{
+                    y: [0, -8, 0],
+                  }}
+                  transition={{
+                    y: {
+                      repeat: Infinity,
+                      duration: 3.5,
+                      ease: "easeInOut",
+                    },
+                  }}
+                  whileHover={{
+                    scale: 1.15,
+                    filter: "brightness(1.1)",
+                    boxShadow: "0 12px 25px rgba(59, 239, 176, 0.5)",
+                  }}
+                />
+              </motion.div>
+
+              {/* Orb Roxa Pequena */}
+              <motion.div
+                className="framer-8z1s0g"
+                style={{
+                  willChange: "transform",
+                  background: "none",
+                } as React.CSSProperties}
+                initial={{ x: 250, y: 150, scale: 0.1, opacity: 0 }}
+                whileInView={{ x: 0, y: 0, scale: 1, opacity: 1 }}
+                viewport={{ once: true, margin: "-50px" }}
+                transition={{
+                  type: "spring",
+                  stiffness: 80,
+                  damping: 12,
+                  mass: 1,
+                  delay: 0.45,
+                }}
+              >
+                <motion.div
+                  style={{
+                    width: "100%",
+                    height: "100%",
+                    borderRadius: "inherit",
+                    background: "radial-gradient(50% 50% at 35% 30%, #9d6bff 0%, #6e2cf4 70%)",
+                    cursor: "pointer",
+                    boxShadow: "0 6px 15px rgba(110, 44, 244, 0.25)",
+                  }}
+                  animate={{
+                    y: [0, -10, 0],
+                  }}
+                  transition={{
+                    y: {
+                      repeat: Infinity,
+                      duration: 4.5,
+                      ease: "easeInOut",
+                    },
+                  }}
+                  whileHover={{
+                    scale: 1.15,
+                    filter: "brightness(1.1)",
+                    boxShadow: "0 10px 20px rgba(110, 44, 244, 0.45)",
+                  }}
+                />
+              </motion.div>
             </div>
           </section>
 
@@ -1352,7 +1491,11 @@ export default function Home() {
                 className="framer-cb70up"
                 data-framer-component-type="RichTextContainer"
                 viewBox="0 0 27.48 16"
-                style={{ overflow: "visible" }}
+                style={{
+                  left: "50%",
+                  transform: "translateX(-50%)",
+                  overflow: "visible",
+                } as React.CSSProperties}
               >
                 <foreignObject
                   className="framer-fit-text"
@@ -1411,7 +1554,7 @@ export default function Home() {
                   "--framer-text-color": "var(--token-334e1e06-3ea0-427c-87cc-dc4cdfea6c2c)",
                 } as React.CSSProperties}
               >
-                feito para cérebros distraídos
+                feito para quem quer treinar a mente, blindar o foco e evoluir
               </p>
             </div>
           </footer>
