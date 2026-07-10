@@ -29,8 +29,8 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="pt-BR" dir="ltr">
-      <body>
+    <html lang="pt-BR" dir="ltr" suppressHydrationWarning>
+      <body suppressHydrationWarning>
         {children}
       </body>
     </html>

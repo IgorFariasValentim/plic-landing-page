@@ -405,19 +405,35 @@ export default function Home() {
 
           {/* S3 MASONRY */}
           <section className="framer-1tgq586" data-framer-name="S3 Masonry">
-            <div className="framer-1mmwjmy" data-framer-component-type="RichTextContainer" style={{ transform: "none" }}>
+            <motion.div
+              className="framer-1mmwjmy"
+              data-framer-component-type="RichTextContainer"
+              initial={{ opacity: 0, y: 25 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true, margin: "-100px" }}
+              transition={{ duration: 0.6, ease: [0.25, 1, 0.5, 1] }}
+            >
               <h2 className="framer-text framer-styles-preset-bbd0w0" data-styles-preset="N3BaEwLgf" dir="auto">
                 Joguinho ou neurociência?
                 <br className="framer-text" />
                 Os dois.
               </h2>
-            </div>
-            <div className="framer-1dgc52u" data-framer-component-type="RichTextContainer" style={{ transform: "none" }}>
+            </motion.div>
+            <motion.div
+              className="framer-1dgc52u"
+              data-framer-component-type="RichTextContainer"
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true, margin: "-100px" }}
+              transition={{ duration: 0.6, delay: 0.1, ease: [0.25, 1, 0.5, 1] }}
+            >
               <p className="framer-text framer-styles-preset-1jhlxst" data-styles-preset="i5KOyVYgw" dir="auto">
                 Treinos de memória, foco e raciocínio disfarçados de jogo. Escolha o que quer afiar hoje.
               </p>
-            </div>
-            <div className="framer-hjdrv4-container">
+            </motion.div>
+            <motion.div
+              className="framer-hjdrv4-container"
+            >
               <a
                 className="framer-mJpbt framer-84n2cm framer-v-84n2cm framer-kaypvo"
                 data-framer-name="Mint"
@@ -455,7 +471,7 @@ export default function Home() {
                   </p>
                 </div>
               </a>
-            </div>
+            </motion.div>
 
             {/* MASONRY GRID */}
             <motion.div
@@ -468,7 +484,13 @@ export default function Home() {
               transition={{ duration: 0.6, ease: [0.44, 0, 0.56, 1] }}
             >
               {/* COL 1 */}
-              <div style={{ display: "flex", flexDirection: "column", rowGap: "16px", width: "100%" }}>
+              <motion.div
+                style={{ display: "flex", flexDirection: "column", rowGap: "16px", width: "100%" }}
+                initial={{ opacity: 0, y: 40 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true, margin: "-50px" }}
+                transition={{ duration: 0.7, delay: 0.1, ease: [0.16, 1, 0.3, 1] }}
+              >
                 <div className="framer-svq47o" data-framer-name="Tile Photo Café">
                   <div
                     data-framer-background-image-wrapper="true"
@@ -599,10 +621,16 @@ export default function Home() {
                     </p>
                   </div>
                 </div>
-              </div>
+              </motion.div>
 
               {/* COL 2 */}
-              <div style={{ display: "flex", flexDirection: "column", rowGap: "16px", width: "100%" }}>
+              <motion.div
+                style={{ display: "flex", flexDirection: "column", rowGap: "16px", width: "100%" }}
+                initial={{ opacity: 0, y: 40 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true, margin: "-50px" }}
+                transition={{ duration: 0.7, delay: 0.25, ease: [0.16, 1, 0.3, 1] }}
+              >
                 <div className="framer-kjo64a" data-framer-name="Tile Streak">
                   <svg className="framer-eS8Hy framer-tnxlkl" role="presentation" viewBox="0 0 24 24">
                     <use href="#2878881455" />
@@ -713,10 +741,16 @@ export default function Home() {
                     </div>
                   </div>
                 </div>
-              </div>
+              </motion.div>
 
               {/* COL 3 */}
-              <div style={{ display: "flex", flexDirection: "column", rowGap: "16px", width: "100%" }}>
+              <motion.div
+                style={{ display: "flex", flexDirection: "column", rowGap: "16px", width: "100%" }}
+                initial={{ opacity: 0, y: 40 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true, margin: "-50px" }}
+                transition={{ duration: 0.7, delay: 0.4, ease: [0.16, 1, 0.3, 1] }}
+              >
                 <div className="framer-15uxd4n" data-framer-name="Tile Liga">
                   <div className="framer-1fo9ed5" data-framer-component-type="RichTextContainer" style={{ transform: "none" }}>
                     <p
@@ -897,10 +931,16 @@ export default function Home() {
                     </p>
                   </div>
                 </div>
-              </div>
+              </motion.div>
 
               {/* COL 4 */}
-              <div style={{ display: "flex", flexDirection: "column", rowGap: "16px", width: "100%" }}>
+              <motion.div
+                style={{ display: "flex", flexDirection: "column", rowGap: "16px", width: "100%" }}
+                initial={{ opacity: 0, y: 40 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true, margin: "-50px" }}
+                transition={{ duration: 0.7, delay: 0.55, ease: [0.16, 1, 0.3, 1] }}
+              >
                 <div className="framer-kh2wng" data-framer-name="Tile Atenção">
                   <div className="framer-1l93ca2" data-framer-component-type="RichTextContainer" style={{ transform: "none" }}>
                     <p
@@ -959,23 +999,43 @@ export default function Home() {
                     </svg>
                   </div>
                 </div>
-              </div>
+              </motion.div>
             </motion.div>
           </section>
 
           {/* S4 NA PRATICA */}
           <section className="framer-160eyxf" data-framer-name="S4 Na Prática">
-            <div className="framer-1fy0ser" data-framer-component-type="RichTextContainer" style={{ transform: "none" }}>
+            <motion.div
+              className="framer-1fy0ser"
+              data-framer-component-type="RichTextContainer"
+              initial={{ opacity: 0, y: 25 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true, margin: "-100px" }}
+              transition={{ duration: 0.6, ease: [0.25, 1, 0.5, 1] }}
+            >
               <h2 className="framer-text framer-styles-preset-bbd0w0" data-styles-preset="N3BaEwLgf" dir="auto">
                 O Plic na prática
               </h2>
-            </div>
-            <div className="framer-1m9lkc0" data-framer-component-type="RichTextContainer" style={{ transform: "none" }}>
+            </motion.div>
+            <motion.div
+              className="framer-1m9lkc0"
+              data-framer-component-type="RichTextContainer"
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true, margin: "-100px" }}
+              transition={{ duration: 0.6, delay: 0.1, ease: [0.25, 1, 0.5, 1] }}
+            >
               <p className="framer-text framer-styles-preset-1jhlxst" data-styles-preset="i5KOyVYgw" dir="auto">
                 Veja o que muda na rotina de quem treina todo dia. Concursos, provas, trabalho — foco é skill.
               </p>
-            </div>
-            <div className="framer-3yjyvc-container">
+            </motion.div>
+            <motion.div
+              className="framer-3yjyvc-container"
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true, margin: "-100px" }}
+              transition={{ duration: 0.6, delay: 0.2, ease: [0.25, 1, 0.5, 1] }}
+            >
               <a
                 className="framer-mJpbt framer-84n2cm framer-v-84n2cm framer-kaypvo"
                 data-framer-name="Mint"
@@ -1013,7 +1073,7 @@ export default function Home() {
                   </p>
                 </div>
               </a>
-            </div>
+            </motion.div>
 
             <div className="framer-1mccq1w" data-framer-name="Floating Cards">
               {/* Card 1 */}
@@ -1297,7 +1357,14 @@ export default function Home() {
           {/* S5 BLOCO ROXO */}
           <section className="framer-mkb7g6" data-framer-name="S5 Bloco Roxo">
             <div className="framer-1xbqxgm">
-              <div className="framer-1zhmb8" data-framer-component-type="RichTextContainer" style={{ transform: "none" }}>
+              <motion.div
+                className="framer-1zhmb8"
+                data-framer-component-type="RichTextContainer"
+                initial={{ opacity: 0, y: 25 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true, margin: "-100px" }}
+                transition={{ duration: 0.6, ease: [0.25, 1, 0.5, 1] }}
+              >
                 <h2
                   className="framer-text framer-styles-preset-hs9tex"
                   data-styles-preset="yt62Ha1Su"
@@ -1306,9 +1373,16 @@ export default function Home() {
                 >
                   Treine brincando
                 </h2>
-              </div>
+              </motion.div>
               <div className="framer-1g5ol7s">
-                <div className="framer-15wnb5r" data-framer-component-type="RichTextContainer" style={{ transform: "none" }}>
+                <motion.div
+                  className="framer-15wnb5r"
+                  data-framer-component-type="RichTextContainer"
+                  initial={{ opacity: 0, y: 20 }}
+                  whileInView={{ opacity: 1, y: 0 }}
+                  viewport={{ once: true, margin: "-100px" }}
+                  transition={{ duration: 0.6, delay: 0.1, ease: [0.25, 1, 0.5, 1] }}
+                >
                   <p
                     className="framer-text"
                     dir="auto"
@@ -1323,8 +1397,14 @@ export default function Home() {
                     <br className="framer-text" />
                     A ciência mostra: o cérebro aprende melhor quando se diverte.
                   </p>
-                </div>
-                <div className="framer-1k9qis7-container">
+                </motion.div>
+                <motion.div
+                  className="framer-1k9qis7-container"
+                  initial={{ opacity: 0, y: 20 }}
+                  whileInView={{ opacity: 1, y: 0 }}
+                  viewport={{ once: true, margin: "-100px" }}
+                  transition={{ duration: 0.6, delay: 0.2, ease: [0.25, 1, 0.5, 1] }}
+                >
                   <a
                     className="framer-mJpbt framer-84n2cm framer-v-84n2cm framer-kaypvo"
                     data-framer-name="Mint"
@@ -1362,10 +1442,17 @@ export default function Home() {
                       </p>
                     </div>
                   </a>
-                </div>
+                </motion.div>
               </div>
             </div>
-            <div className="framer-1nqjj3u" data-framer-name="Vídeo">
+            <motion.div
+              className="framer-1nqjj3u"
+              data-framer-name="Vídeo"
+              initial={{ opacity: 0, scale: 0.95, y: 30 }}
+              whileInView={{ opacity: 1, scale: 1, y: 0 }}
+              viewport={{ once: true, margin: "-50px" }}
+              transition={{ duration: 0.7, type: "spring", stiffness: 80, damping: 15, delay: 0.2 }}
+            >
               <div
                 data-framer-background-image-wrapper="true"
                 style={{
@@ -1401,24 +1488,60 @@ export default function Home() {
                   <use href="#408949868" />
                 </svg>
               </div>
-            </div>
+            </motion.div>
           </section>
 
           {/* S6 FAQ */}
           <FAQ />
 
           {/* S7 MEGA CTA */}
-          <section className="framer-1vzk6aq" data-framer-name="S7 Mega CTA" id="download">
-            <div className="framer-1lbabb5">
+          <section className="framer-1vzk6aq" data-framer-name="S7 Mega CTA" id="download" style={{ paddingBottom: "48px" } as React.CSSProperties}>
+            <div className="framer-1lbabb5" style={{ maxWidth: "100%", paddingLeft: "5%", paddingRight: "5%", gap: "40px" } as React.CSSProperties}>
               <div className="framer-8fj9js">
-                <div className="framer-1lluw6d" data-framer-component-type="RichTextContainer" style={{ transform: "none" }}>
+                <motion.div
+                  className="framer-1lluw6d"
+                  data-framer-component-type="RichTextContainer"
+                  initial={{ opacity: 0, y: 25 }}
+                  whileInView={{ opacity: 1, y: 0 }}
+                  viewport={{ once: true, margin: "-100px" }}
+                  transition={{ duration: 0.6, ease: [0.25, 1, 0.5, 1] }}
+                >
                   <h2 className="framer-text framer-styles-preset-hs9tex" data-styles-preset="yt62Ha1Su" dir="auto">
                     Comece a treinar hoje.
                     <br className="framer-text" />
                     Veja até onde seu foco chega.
                   </h2>
-                </div>
-                <div className="framer-17s6etj-container">
+                </motion.div>
+
+                {/* Informações úteis - Micro benefícios */}
+                <motion.div
+                  style={{ display: "flex", flexWrap: "wrap", gap: "16px", marginTop: "-8px", marginBottom: "8px" }}
+                  initial={{ opacity: 0, y: 15 }}
+                  whileInView={{ opacity: 1, y: 0 }}
+                  viewport={{ once: true, margin: "-100px" }}
+                  transition={{ duration: 0.6, delay: 0.1, ease: [0.25, 1, 0.5, 1] }}
+                >
+                  <div style={{ display: "flex", alignItems: "center", gap: "6px", fontSize: "14px", fontWeight: 600, color: "var(--token-11b30af8-ab90-4da4-b47d-93634e8a5bbe)" }}>
+                    <span style={{ fontSize: "16px" }}>⚡</span> Treinos de 5 min
+                  </div>
+                  <div style={{ display: "flex", alignItems: "center", gap: "6px", fontSize: "14px", fontWeight: 600, color: "var(--token-11b30af8-ab90-4da4-b47d-93634e8a5bbe)" }}>
+                    <span style={{ fontSize: "16px" }}>🧠</span> Neurociência aplicada
+                  </div>
+                  <div style={{ display: "flex", alignItems: "center", gap: "6px", fontSize: "14px", fontWeight: 600, color: "var(--token-11b30af8-ab90-4da4-b47d-93634e8a5bbe)" }}>
+                    <span style={{ fontSize: "16px" }}>✨</span> 100% sem anúncios
+                  </div>
+                  <div style={{ display: "flex", alignItems: "center", gap: "6px", fontSize: "14px", fontWeight: 600, color: "var(--token-11b30af8-ab90-4da4-b47d-93634e8a5bbe)" }}>
+                    <span style={{ fontSize: "16px" }}>📱</span> iOS & Android
+                  </div>
+                </motion.div>
+
+                <motion.div
+                  className="framer-17s6etj-container"
+                  initial={{ opacity: 0, y: 15 }}
+                  whileInView={{ opacity: 1, y: 0 }}
+                  viewport={{ once: true, margin: "-100px" }}
+                  transition={{ duration: 0.6, delay: 0.2, ease: [0.25, 1, 0.5, 1] }}
+                >
                   <a
                     className="framer-mJpbt framer-84n2cm framer-v-1qjoq8k framer-kaypvo"
                     data-framer-name="Navy"
@@ -1456,9 +1579,17 @@ export default function Home() {
                       </p>
                     </div>
                   </a>
-                </div>
+                </motion.div>
               </div>
-              <div className="framer-10f654o" data-framer-name="QR Code">
+              <motion.div
+                className="framer-10f654o"
+                data-framer-name="QR Code"
+                style={{ marginLeft: "auto" } as React.CSSProperties}
+                initial={{ opacity: 0, scale: 0.8, x: 50 }}
+                whileInView={{ opacity: 1, scale: 1, x: 0 }}
+                viewport={{ once: true, margin: "-100px" }}
+                transition={{ duration: 0.6, type: "spring", stiffness: 80, damping: 12, delay: 0.35 }}
+              >
                 <svg className="framer-6X4Mm framer-oy323j" role="presentation" viewBox="0 0 24 24">
                   <use href="#4255951704" />
                 </svg>
@@ -1477,7 +1608,7 @@ export default function Home() {
                     aponte a câmera
                   </p>
                 </div>
-              </div>
+              </motion.div>
             </div>
             <motion.div
               className="framer-bejy53"
@@ -1524,9 +1655,22 @@ export default function Home() {
           </section>
 
           {/* FOOTER */}
-          <footer className="framer-1039rek" data-border="true" data-framer-name="Footer">
+          <footer
+            className="framer-1039rek"
+            data-border="true"
+            data-framer-name="Footer"
+            style={{
+              backgroundColor: "var(--token-d83de2d7-fb34-4d7b-ae99-a8764e9c0184)",
+              borderTop: "1px solid rgba(16, 18, 46, 0.12)",
+            } as React.CSSProperties}
+          >
             <div className="framer-169g8kc">
-              <svg className="framer-gFLMO framer-hkl5hd" role="presentation" viewBox="0 0 24 24">
+              <svg
+                className="framer-gFLMO framer-hkl5hd"
+                role="presentation"
+                viewBox="0 0 24 24"
+                style={{ fill: "rgba(16, 18, 46, 0.8)" } as React.CSSProperties}
+              >
                 <use href="#3984941335" />
               </svg>
               <div className="framer-iwn0zi" data-framer-component-type="RichTextContainer" style={{ transform: "none" }}>
@@ -1537,7 +1681,7 @@ export default function Home() {
                     "--framer-font-size": "12px",
                     "--framer-line-height": "1em",
                     "--framer-text-alignment": "left",
-                    "--framer-text-color": "var(--token-334e1e06-3ea0-427c-87cc-dc4cdfea6c2c)",
+                    "--framer-text-color": "rgba(16, 18, 46, 0.7)",
                   } as React.CSSProperties}
                 >
                   Brasil | Português ▾ · © 2026 Plic · Termos de serviço · Política de privacidade
@@ -1551,7 +1695,7 @@ export default function Home() {
                 style={{
                   "--framer-font-size": "12px",
                   "--framer-line-height": "1em",
-                  "--framer-text-color": "var(--token-334e1e06-3ea0-427c-87cc-dc4cdfea6c2c)",
+                  "--framer-text-color": "rgba(16, 18, 46, 0.7)",
                 } as React.CSSProperties}
               >
                 feito para quem quer treinar a mente, blindar o foco e evoluir
