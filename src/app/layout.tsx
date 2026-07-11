@@ -30,6 +30,31 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="pt-BR" dir="ltr" suppressHydrationWarning>
+      <head>
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `
+              (function() {
+                try {
+                  const observer = new MutationObserver((mutations) => {
+                    for (let i = 0; i < mutations.length; i++) {
+                      const mutation = mutations[i];
+                      if (mutation.target && mutation.target.removeAttribute) {
+                        mutation.target.removeAttribute('bis_skin_checked');
+                      }
+                    }
+                  });
+                  observer.observe(document.documentElement, {
+                    attributes: true,
+                    attributeFilter: ['bis_skin_checked'],
+                    subtree: true
+                  });
+                } catch (e) {}
+              })();
+            `
+          }}
+        />
+      </head>
       <body suppressHydrationWarning>
         {children}
       </body>
