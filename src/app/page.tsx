@@ -1559,220 +1559,225 @@ export default function Home() {
             data-framer-name="S7 Mega CTA"
             id="download"
             style={{
-              paddingBottom: "64px",
               backgroundColor: "var(--token-11b30af8-ab90-4da4-b47d-93634e8a5bbe)",
+              display: "flex",
+              flexDirection: "column",
+              alignItems: "center",
+              justifyContent: "center",
+              paddingTop: "96px",
+              position: "relative",
+              overflow: "hidden",
             } as React.CSSProperties}
           >
             <div
-              className="framer-1lbabb5"
               style={{
-                maxWidth: "100%",
-                paddingLeft: "5%",
-                paddingRight: "5%",
-                gap: "40px",
+                width: "100%",
+                maxWidth: "800px",
+                display: "flex",
+                flexDirection: "column",
+                alignItems: "center",
+                justifyContent: "center",
+                paddingLeft: "24px",
+                paddingRight: "24px",
+                position: "relative",
+                zIndex: 2,
               } as React.CSSProperties}
             >
-              <div className="framer-8fj9js">
-                <motion.div
-                  className="framer-1lluw6d"
-                  data-framer-component-type="RichTextContainer"
-                  initial={{ opacity: 0, y: 25 }}
-                  whileInView={{ opacity: 1, y: 0 }}
-                  viewport={{ once: true, margin: "-100px" }}
-                  transition={{ duration: 0.6, ease: [0.25, 1, 0.5, 1] }}
-                >
-                  <h2
-                    className="framer-text framer-styles-preset-hs9tex"
-                    data-styles-preset="yt62Ha1Su"
-                    dir="auto"
-                    style={{
-                      color: "#FAF8F4",
-                    } as React.CSSProperties}
-                  >
-                    Comece a treinar hoje.
-                    <br className="framer-text" />
-                    <span style={{ color: "var(--token-d83de2d7-fb34-4d7b-ae99-a8764e9c0184)" }}>
-                      Veja até onde seu foco chega.
-                    </span>
-                  </h2>
-                </motion.div>
-
-                {/* Informações úteis - Micro benefícios */}
-                <motion.div
-                  style={{ display: "flex", flexWrap: "wrap", gap: "10px", marginTop: "12px", marginBottom: "20px" }}
-                  initial={{ opacity: 0, y: 15 }}
-                  whileInView={{ opacity: 1, y: 0 }}
-                  viewport={{ once: true, margin: "-100px" }}
-                  transition={{ duration: 0.6, delay: 0.1, ease: [0.25, 1, 0.5, 1] }}
-                >
-                  <div
-                    style={{
-                      display: "flex",
-                      alignItems: "center",
-                      gap: "6px",
-                      fontSize: "13px",
-                      fontWeight: 600,
-                      color: "#FAF8F4",
-                      backgroundColor: "rgba(250, 248, 244, 0.08)",
-                      border: "1px solid rgba(250, 248, 244, 0.12)",
-                      padding: "6px 12px",
-                      borderRadius: "100px",
-                    }}
-                  >
-                    <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="var(--token-d83de2d7-fb34-4d7b-ae99-a8764e9c0184)" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" style={{ flexShrink: 0 }}>
-                      <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/>
-                    </svg>
-                    <span>Treinos de 5 min</span>
-                  </div>
-                  <div
-                    style={{
-                      display: "flex",
-                      alignItems: "center",
-                      gap: "6px",
-                      fontSize: "13px",
-                      fontWeight: 600,
-                      color: "#FAF8F4",
-                      backgroundColor: "rgba(250, 248, 244, 0.08)",
-                      border: "1px solid rgba(250, 248, 244, 0.12)",
-                      padding: "6px 12px",
-                      borderRadius: "100px",
-                    }}
-                  >
-                    <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="var(--token-d83de2d7-fb34-4d7b-ae99-a8764e9c0184)" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" style={{ flexShrink: 0 }}>
-                      <path d="M9.5 2A2.5 2.5 0 0 1 12 4.5v15a2.5 2.5 0 0 1-4.96-.44 2.5 2.5 0 0 1 0-3.12 3 3 0 0 1 0-4.88 2.5 2.5 0 0 1 0-3.12A2.5 2.5 0 0 1 9.5 2z"/>
-                      <path d="M14.5 2A2.5 2.5 0 0 0 12 4.5v15a2.5 2.5 0 0 0 4.96-.44 2.5 2.5 0 0 0 0-3.12 3 3 0 0 0 0-4.88 2.5 2.5 0 0 0 0-3.12A2.5 2.5 0 0 0 14.5 2z"/>
-                    </svg>
-                    <span>Neurociência aplicada</span>
-                  </div>
-                  <div
-                    style={{
-                      display: "flex",
-                      alignItems: "center",
-                      gap: "6px",
-                      fontSize: "13px",
-                      fontWeight: 600,
-                      color: "#FAF8F4",
-                      backgroundColor: "rgba(250, 248, 244, 0.08)",
-                      border: "1px solid rgba(250, 248, 244, 0.12)",
-                      padding: "6px 12px",
-                      borderRadius: "100px",
-                    }}
-                  >
-                    <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="var(--token-d83de2d7-fb34-4d7b-ae99-a8764e9c0184)" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" style={{ flexShrink: 0 }}>
-                      <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
-                      <path d="m9 11 2 2 4-4"/>
-                    </svg>
-                    <span>100% sem anúncios</span>
-                  </div>
-                  <div
-                    style={{
-                      display: "flex",
-                      alignItems: "center",
-                      gap: "6px",
-                      fontSize: "13px",
-                      fontWeight: 600,
-                      color: "#FAF8F4",
-                      backgroundColor: "rgba(250, 248, 244, 0.08)",
-                      border: "1px solid rgba(250, 248, 244, 0.12)",
-                      padding: "6px 12px",
-                      borderRadius: "100px",
-                    }}
-                  >
-                    <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="var(--token-d83de2d7-fb34-4d7b-ae99-a8764e9c0184)" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" style={{ flexShrink: 0 }}>
-                      <rect x="5" y="2" width="14" height="20" rx="2" ry="2"/>
-                      <line x1="12" y1="18" x2="12.01" y2="18"/>
-                    </svg>
-                    <span>iOS & Android</span>
-                  </div>
-                </motion.div>
-
-                <motion.div
-                  className="framer-17s6etj-container"
-                  initial={{ opacity: 0, y: 15 }}
-                  whileInView={{ opacity: 1, y: 0 }}
-                  viewport={{ once: true, margin: "-100px" }}
-                  transition={{ duration: 0.6, delay: 0.2, ease: [0.25, 1, 0.5, 1] }}
-                >
-                  <a
-                    className="framer-mJpbt framer-84n2cm framer-v-1qjoq8k framer-kaypvo"
-                    data-framer-name="Navy"
-                    data-reset="button"
-                    href="#download"
-                    style={{
-                      backgroundColor: "var(--token-d83de2d7-fb34-4d7b-ae99-a8764e9c0184)",
-                      borderBottomLeftRadius: "999px",
-                      borderBottomRightRadius: "999px",
-                      borderTopLeftRadius: "999px",
-                      borderTopRightRadius: "999px",
-                    } as React.CSSProperties}
-                  >
-                    <div
-                      className="framer-1f9gka"
-                      data-framer-component-type="RichTextContainer"
-                      style={{
-                        "--extracted-r6o4lv": "var(--token-11b30af8-ab90-4da4-b47d-93634e8a5bbe)",
-                        transform: "none",
-                      } as React.CSSProperties}
-                    >
-                      <p
-                        className="framer-text"
-                        dir="auto"
-                        style={{
-                          "--font-selector": "SW50ZXItU2VtaUJvbGQ=",
-                          "--framer-font-size": "14px",
-                          "--framer-font-weight": 600,
-                          "--framer-line-height": "1em",
-                          "--framer-text-color": "var(--token-11b30af8-ab90-4da4-b47d-93634e8a5bbe)",
-                        } as React.CSSProperties}
-                      >
-                        Baixe o app
-                      </p>
-                    </div>
-                  </a>
-                </motion.div>
-              </div>
+              {/* Header */}
               <motion.div
-                className="framer-10f654o"
-                data-framer-name="QR Code"
-                style={{ marginLeft: "auto", color: "#FAF8F4" } as React.CSSProperties}
-                initial={{ opacity: 0, scale: 0.8, x: 50 }}
-                whileInView={{ opacity: 1, scale: 1, x: 0 }}
+                initial={{ opacity: 0, y: 25 }}
+                whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, margin: "-100px" }}
-                transition={{ duration: 0.6, type: "spring", stiffness: 80, damping: 12, delay: 0.35 }}
+                transition={{ duration: 0.6, ease: [0.25, 1, 0.5, 1] }}
+                style={{ textAlign: "center", marginBottom: "16px" }}
               >
-                <svg
-                  className="framer-6X4Mm framer-oy323j"
-                  role="presentation"
-                  viewBox="0 0 24 24"
+                <h2
+                  className="framer-text framer-styles-preset-hs9tex"
+                  data-styles-preset="yt62Ha1Su"
                   style={{
-                    width: "120px",
-                    height: "120px",
-                    "--1m973uw": "#FAF8F4",
-                    "--js9iwy": "1.5",
-                    stroke: "#FAF8F4",
-                    fill: "none",
-                    display: "block",
+                    color: "#FAF8F4",
+                    textAlign: "center",
+                    fontSize: "clamp(36px, 5vw, 64px)",
+                    lineHeight: "1.15",
+                    fontWeight: 800,
                   } as React.CSSProperties}
                 >
-                  <use href="#4255951704" />
-                </svg>
-                <div className="framer-13xa6d" data-framer-component-type="RichTextContainer" style={{ transform: "none" }}>
-                  <p
-                    className="framer-text"
-                    dir="auto"
-                    style={{
-                      "--font-selector": "SW50ZXItTWVkaXVt",
-                      "--framer-font-size": "12px",
-                      "--framer-font-weight": 500,
-                      "--framer-line-height": "1em",
-                      "--framer-text-color": "#FAF8F4",
-                    } as React.CSSProperties}
-                  >
-                    aponte a câmera
-                  </p>
+                  Comece a treinar hoje.{" "}
+                  <span style={{ color: "var(--token-d83de2d7-fb34-4d7b-ae99-a8764e9c0184)", display: "block", marginTop: "8px" }}>
+                    Veja até onde seu foco chega.
+                  </span>
+                </h2>
+              </motion.div>
+
+              {/* Badges in the exact order: 100% sem anúncios, iOS & Android, Treinos de 5 min, Neurociência aplicada */}
+              <motion.div
+                style={{
+                  display: "flex",
+                  justifyContent: "center",
+                  flexWrap: "wrap",
+                  gap: "10px",
+                  marginTop: "12px",
+                  marginBottom: "28px",
+                }}
+                initial={{ opacity: 0, y: 15 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true, margin: "-100px" }}
+                transition={{ duration: 0.6, delay: 0.1, ease: [0.25, 1, 0.5, 1] }}
+              >
+                {/* 100% sem anúncios */}
+                <div
+                  style={{
+                    display: "flex",
+                    alignItems: "center",
+                    gap: "6px",
+                    fontSize: "13px",
+                    fontWeight: 600,
+                    color: "#FAF8F4",
+                    backgroundColor: "rgba(250, 248, 244, 0.08)",
+                    border: "1px solid rgba(250, 248, 244, 0.12)",
+                    padding: "6px 12px",
+                    borderRadius: "100px",
+                  }}
+                >
+                  <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="var(--token-d83de2d7-fb34-4d7b-ae99-a8764e9c0184)" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" style={{ flexShrink: 0 }}>
+                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                    <path d="m9 11 2 2 4-4"/>
+                  </svg>
+                  <span>100% sem anúncios</span>
+                </div>
+
+                {/* iOS & Android */}
+                <div
+                  style={{
+                    display: "flex",
+                    alignItems: "center",
+                    gap: "6px",
+                    fontSize: "13px",
+                    fontWeight: 600,
+                    color: "#FAF8F4",
+                    backgroundColor: "rgba(250, 248, 244, 0.08)",
+                    border: "1px solid rgba(250, 248, 244, 0.12)",
+                    padding: "6px 12px",
+                    borderRadius: "100px",
+                  }}
+                >
+                  <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="var(--token-d83de2d7-fb34-4d7b-ae99-a8764e9c0184)" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" style={{ flexShrink: 0 }}>
+                    <rect x="5" y="2" width="14" height="20" rx="2" ry="2"/>
+                    <line x1="12" y1="18" x2="12.01" y2="18"/>
+                  </svg>
+                  <span>iOS & Android</span>
+                </div>
+
+                {/* Treinos de 5 min */}
+                <div
+                  style={{
+                    display: "flex",
+                    alignItems: "center",
+                    gap: "6px",
+                    fontSize: "13px",
+                    fontWeight: 600,
+                    color: "#FAF8F4",
+                    backgroundColor: "rgba(250, 248, 244, 0.08)",
+                    border: "1px solid rgba(250, 248, 244, 0.12)",
+                    padding: "6px 12px",
+                    borderRadius: "100px",
+                  }}
+                >
+                  <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="var(--token-d83de2d7-fb34-4d7b-ae99-a8764e9c0184)" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" style={{ flexShrink: 0 }}>
+                    <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/>
+                  </svg>
+                  <span>Treinos de 5 min</span>
+                </div>
+
+                {/* Neurociência aplicada */}
+                <div
+                  style={{
+                    display: "flex",
+                    alignItems: "center",
+                    gap: "6px",
+                    fontSize: "13px",
+                    fontWeight: 600,
+                    color: "#FAF8F4",
+                    backgroundColor: "rgba(250, 248, 244, 0.08)",
+                    border: "1px solid rgba(250, 248, 244, 0.12)",
+                    padding: "6px 12px",
+                    borderRadius: "100px",
+                  }}
+                >
+                  <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="var(--token-d83de2d7-fb34-4d7b-ae99-a8764e9c0184)" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" style={{ flexShrink: 0 }}>
+                    <path d="M9.5 2A2.5 2.5 0 0 1 12 4.5v15a2.5 2.5 0 0 1-4.96-.44 2.5 2.5 0 0 1 0-3.12 3 3 0 0 1 0-4.88 2.5 2.5 0 0 1 0-3.12A2.5 2.5 0 0 1 9.5 2z"/>
+                    <path d="M14.5 2A2.5 2.5 0 0 0 12 4.5v15a2.5 2.5 0 0 0 4.96-.44 2.5 2.5 0 0 0 0-3.12 3 3 0 0 0 0-4.88 2.5 2.5 0 0 0 0-3.12A2.5 2.5 0 0 0 14.5 2z"/>
+                  </svg>
+                  <span>Neurociência aplicada</span>
                 </div>
               </motion.div>
+
+              {/* Centered App Store & Google Play Buttons */}
+              <motion.div
+                style={{
+                  display: "flex",
+                  justifyContent: "center",
+                  alignItems: "center",
+                  gap: "16px",
+                  marginTop: "8px",
+                  marginBottom: "40px",
+                }}
+                initial={{ opacity: 0, y: 15 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true, margin: "-100px" }}
+                transition={{ duration: 0.6, delay: 0.2, ease: [0.25, 1, 0.5, 1] }}
+              >
+                <motion.a
+                  href="#download"
+                  whileHover={{ scale: 1.05 }}
+                  whileTap={{ scale: 0.98 }}
+                  style={{
+                    display: "flex",
+                    alignItems: "center",
+                    justifyContent: "center",
+                    gap: "8px",
+                    backgroundColor: "var(--token-d83de2d7-fb34-4d7b-ae99-a8764e9c0184)",
+                    color: "var(--token-11b30af8-ab90-4da4-b47d-93634e8a5bbe)",
+                    fontWeight: 600,
+                    fontSize: "14px",
+                    padding: "12px 24px",
+                    borderRadius: "99px",
+                    textDecoration: "none",
+                    transition: "box-shadow 0.2s ease",
+                    cursor: "pointer",
+                  } as React.CSSProperties}
+                >
+                  <div className="framer-DzSTT" style={{ width: "14px", height: "16px", backgroundColor: "var(--token-11b30af8-ab90-4da4-b47d-93634e8a5bbe)" }} />
+                  <span>App Store</span>
+                </motion.a>
+                <motion.a
+                  href="#download"
+                  whileHover={{ scale: 1.05 }}
+                  whileTap={{ scale: 0.98 }}
+                  style={{
+                    display: "flex",
+                    alignItems: "center",
+                    justifyContent: "center",
+                    gap: "8px",
+                    backgroundColor: "rgba(250, 248, 244, 0.08)",
+                    border: "1px solid rgba(250, 248, 244, 0.15)",
+                    color: "#FAF8F4",
+                    fontWeight: 600,
+                    fontSize: "14px",
+                    padding: "12px 24px",
+                    borderRadius: "99px",
+                    textDecoration: "none",
+                    transition: "box-shadow 0.2s ease",
+                    cursor: "pointer",
+                  } as React.CSSProperties}
+                >
+                  <div className="framer-DR7zB" style={{ width: "14px", height: "16px", backgroundColor: "#FAF8F4" }} />
+                  <span>Google Play</span>
+                </motion.a>
+              </motion.div>
             </div>
+
+            {/* Giant Centered Wordmark resting at the bottom */}
             <motion.div
               className="framer-bejy53"
               data-framer-name="Wordmark Wrap"
@@ -1787,19 +1792,20 @@ export default function Home() {
                 alignItems: "center",
                 pointerEvents: "none",
                 userSelect: "none",
-                position: "absolute",
-                bottom: "0",
-                left: "50%",
-                transform: "translateX(-50%)",
+                position: "relative",
+                marginTop: "48px",
+                marginBottom: "-10px",
+                left: "0",
                 height: "auto",
                 overflow: "visible",
+                zIndex: 1,
               } as React.CSSProperties}
             >
               <span
                 style={{
                   fontFamily: '"Inter", sans-serif',
                   fontWeight: 800,
-                  fontSize: "clamp(80px, 20vw, 280px)",
+                  fontSize: "clamp(120px, 40vw, 650px)",
                   letterSpacing: "-0.05em",
                   lineHeight: "0.8",
                   color: "#FAF8F4",
