@@ -1794,7 +1794,7 @@ export default function Home() {
                 userSelect: "none",
                 position: "relative",
                 marginTop: "48px",
-                marginBottom: "-10px",
+                marginBottom: "clamp(64px, 10.5vw, 170px)",
                 left: "0",
                 height: "auto",
                 overflow: "visible",
@@ -1822,54 +1822,74 @@ export default function Home() {
 
           {/* FOOTER */}
           <footer
-            className="framer-1039rek"
-            data-border="true"
             data-framer-name="Footer"
             style={{
               backgroundColor: "var(--token-11b30af8-ab90-4da4-b47d-93634e8a5bbe)",
-              borderTop: "1px solid rgba(250, 248, 244, 0.08)",
+              width: "100%",
+              display: "flex",
+              justifyContent: "center",
+              padding: "0 clamp(24px, 8vw, 120px)",
             } as React.CSSProperties}
           >
-            <div className="framer-169g8kc">
-              <svg
-                className="framer-gFLMO framer-hkl5hd"
-                role="presentation"
-                viewBox="0 0 24 24"
-                style={{ fill: "rgba(250, 248, 244, 0.8)" } as React.CSSProperties}
-              >
-                <use href="#3984941335" />
-              </svg>
-              <div className="framer-iwn0zi" data-framer-component-type="RichTextContainer" style={{ transform: "none" }}>
-                <p
-                  className="framer-text"
-                  dir="auto"
-                  style={{
-                    "--font-selector": "SW50ZXItTWVkaXVt",
-                    "--framer-font-size": "12px",
-                    "--framer-font-weight": 500,
-                    "--framer-line-height": "1.4em",
-                    "--framer-text-alignment": "left",
-                    "--framer-text-color": "rgba(250, 248, 244, 0.7)",
-                  } as React.CSSProperties}
-                >
-                  Brasil | Português ▾ · © 2026 Plic · Termos de serviço · Política de privacidade
-                </p>
-              </div>
-            </div>
-            <div className="framer-1ntukab" data-framer-component-type="RichTextContainer" style={{ transform: "none" }}>
+            <div
+              style={{
+                width: "100%",
+                maxWidth: "1200px",
+                borderTop: "1px solid rgba(250, 248, 244, 0.12)",
+                display: "flex",
+                flexWrap: "wrap",
+                justifyContent: "space-between",
+                alignItems: "center",
+                gap: "12px 24px",
+                padding: "22px 0 26px",
+              } as React.CSSProperties}
+            >
               <p
-                className="framer-text"
-                dir="auto"
                 style={{
-                  "--font-selector": "SW50ZXItTWVkaXVt",
-                  "--framer-font-size": "12px",
-                  "--framer-font-weight": 500,
-                  "--framer-line-height": "1.4em",
-                  "--framer-text-color": "rgba(250, 248, 244, 0.7)",
+                  fontFamily: '"Inter", sans-serif',
+                  fontSize: "13px",
+                  fontWeight: 500,
+                  lineHeight: "1.4em",
+                  color: "rgba(250, 248, 244, 0.6)",
+                  margin: 0,
                 } as React.CSSProperties}
               >
-                feito para quem quer treinar a mente, blindar o foco e evoluir
+                © 2026 Plic. Feito para quem quer treinar a mente.
               </p>
+              <nav
+                style={{
+                  display: "flex",
+                  alignItems: "center",
+                  gap: "32px",
+                } as React.CSSProperties}
+              >
+                <a
+                  href="#"
+                  style={{
+                    fontFamily: '"Inter", sans-serif',
+                    fontSize: "13px",
+                    fontWeight: 500,
+                    lineHeight: "1.4em",
+                    color: "rgba(250, 248, 244, 0.75)",
+                    textDecoration: "none",
+                  } as React.CSSProperties}
+                >
+                  Termos de serviço
+                </a>
+                <a
+                  href="#"
+                  style={{
+                    fontFamily: '"Inter", sans-serif',
+                    fontSize: "13px",
+                    fontWeight: 500,
+                    lineHeight: "1.4em",
+                    color: "rgba(250, 248, 244, 0.75)",
+                    textDecoration: "none",
+                  } as React.CSSProperties}
+                >
+                  Política de privacidade
+                </a>
+              </nav>
             </div>
           </footer>
         </div>
