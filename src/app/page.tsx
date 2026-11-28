@@ -87,7 +87,7 @@ export default function Home() {
                 className="framer-mJpbt framer-84n2cm framer-v-84n2cm framer-kaypvo"
                 data-framer-name="Navy"
                 data-reset="button"
-                href="#download"
+                href="/app"
                 style={{
                   backgroundColor: "var(--token-11b30af8-ab90-4da4-b47d-93634e8a5bbe)",
                   borderBottomLeftRadius: "999px",
@@ -191,7 +191,7 @@ export default function Home() {
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.2, duration: 0.5, ease: [0.44, 0, 0.56, 1] }}
             >
-              <a className="framer-1y09dr2 framer-lux5qc" data-framer-name="App Store Badge" href="#download">
+              <a className="framer-1y09dr2 framer-lux5qc" data-framer-name="App Store Badge" href="/app">
                 <div className="framer-DzSTT framer-1s7rqhl"></div>
                 <div className="framer-alm2k7">
                   <div className="framer-1flb07w" data-framer-component-type="RichTextContainer" style={{ transform: "none" }}>
@@ -224,7 +224,7 @@ export default function Home() {
                   </div>
                 </div>
               </a>
-              <a className="framer-1u17vaw framer-lux5qc" data-framer-name="Google Play Badge" href="#download">
+              <a className="framer-1u17vaw framer-lux5qc" data-framer-name="Google Play Badge" href="/app">
                 <div className="framer-DR7zB framer-na68ah"></div>
                 <div className="framer-19e4x2k">
                   <div className="framer-3ph7ep" data-framer-component-type="RichTextContainer" style={{ transform: "none" }}>
@@ -497,7 +497,7 @@ export default function Home() {
                 className="framer-mJpbt framer-84n2cm framer-v-84n2cm framer-kaypvo"
                 data-framer-name="Mint"
                 data-reset="button"
-                href="#download"
+                href="/app"
                 style={{
                   backgroundColor: "var(--token-d83de2d7-fb34-4d7b-ae99-a8764e9c0184)",
                   borderBottomLeftRadius: "999px",
@@ -1099,7 +1099,7 @@ export default function Home() {
                 className="framer-mJpbt framer-84n2cm framer-v-84n2cm framer-kaypvo"
                 data-framer-name="Mint"
                 data-reset="button"
-                href="#download"
+                href="/app"
                 style={{
                   backgroundColor: "var(--token-d83de2d7-fb34-4d7b-ae99-a8764e9c0184)",
                   borderBottomLeftRadius: "999px",
@@ -1468,7 +1468,7 @@ export default function Home() {
                     className="framer-mJpbt framer-84n2cm framer-v-84n2cm framer-kaypvo"
                     data-framer-name="Mint"
                     data-reset="button"
-                    href="#download"
+                    href="/app"
                     style={{
                       backgroundColor: "var(--token-d83de2d7-fb34-4d7b-ae99-a8764e9c0184)",
                       borderBottomLeftRadius: "999px",
@@ -1728,7 +1728,7 @@ export default function Home() {
                 transition={{ duration: 0.6, delay: 0.2, ease: [0.25, 1, 0.5, 1] }}
               >
                 <motion.a
-                  href="#download"
+                  href="/app"
                   whileHover={{ scale: 1.05 }}
                   whileTap={{ scale: 0.98 }}
                   style={{
@@ -1751,7 +1751,7 @@ export default function Home() {
                   <span>App Store</span>
                 </motion.a>
                 <motion.a
-                  href="#download"
+                  href="/app"
                   whileHover={{ scale: 1.05 }}
                   whileTap={{ scale: 0.98 }}
                   style={{

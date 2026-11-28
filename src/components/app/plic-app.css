@@ -1,0 +1,331 @@
+.plic-shell {
+  --plic-bg: #faf8f4;
+  --plic-surface: #ffffff;
+  --plic-muted-bg: #ededea;
+  --plic-navy: #10122e;
+  --plic-sub: #62647e;
+  --plic-purple: #6e2cf4;
+  --plic-purple-soft: rgba(110, 44, 244, 0.1);
+  --plic-mint: #3befb0;
+  --plic-orange: #ff6b2c;
+  --plic-border: rgba(16, 18, 46, 0.08);
+  min-height: 100vh;
+  background: var(--plic-bg);
+  color: var(--plic-navy);
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+  display: flex;
+  flex-direction: column;
+}
+
+.plic-layout {
+  display: flex;
+  flex: 1;
+  width: 100%;
+  max-width: 1120px;
+  margin: 0 auto;
+}
+
+.plic-sidebar {
+  display: none;
+}
+
+@media (min-width: 860px) {
+  .plic-sidebar {
+    display: flex;
+    flex-direction: column;
+    width: 240px;
+    flex-shrink: 0;
+    padding: 28px 20px;
+    border-right: 1px solid var(--plic-border);
+    gap: 8px;
+    position: sticky;
+    top: 0;
+    height: 100vh;
+  }
+}
+
+.plic-main {
+  flex: 1;
+  padding: 20px 18px 96px;
+  max-width: 780px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+@media (min-width: 860px) {
+  .plic-main {
+    padding: 32px 36px 48px;
+  }
+}
+
+.plic-topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 24px;
+  gap: 12px;
+}
+
+.plic-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  text-decoration: none;
+  color: var(--plic-navy);
+  font-weight: 800;
+  font-size: 20px;
+  letter-spacing: -0.03em;
+}
+
+.plic-brand-dot {
+  width: 28px;
+  height: 28px;
+  border-radius: 9px;
+  background: var(--plic-purple);
+  color: #faf8f4;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 15px;
+}
+
+.plic-stats-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.plic-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: var(--plic-surface);
+  border: 1px solid var(--plic-border);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.plic-nav-btn {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 14px;
+  border: none;
+  background: transparent;
+  color: var(--plic-sub);
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  text-align: left;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+
+.plic-nav-btn:hover {
+  background: rgba(16, 18, 46, 0.04);
+  color: var(--plic-navy);
+}
+
+.plic-nav-btn.active {
+  background: var(--plic-purple-soft);
+  color: var(--plic-purple);
+  font-weight: 700;
+}
+
+.plic-bottom-nav {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  z-index: 50;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  background: rgba(250, 248, 244, 0.94);
+  backdrop-filter: blur(12px);
+  border-top: 1px solid var(--plic-border);
+  padding: 8px 8px calc(8px + env(safe-area-inset-bottom));
+}
+
+@media (min-width: 860px) {
+  .plic-bottom-nav {
+    display: none;
+  }
+}
+
+.plic-bottom-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+  border: none;
+  background: transparent;
+  color: var(--plic-sub);
+  font-size: 11px;
+  font-weight: 600;
+  padding: 6px 4px;
+  border-radius: 12px;
+  cursor: pointer;
+}
+
+.plic-bottom-btn.active {
+  color: var(--plic-purple);
+  font-weight: 700;
+}
+
+.plic-hero-card {
+  background: var(--plic-purple);
+  color: #faf8f4;
+  border-radius: 24px;
+  padding: 24px;
+  margin-bottom: 24px;
+  box-shadow: 0 12px 32px rgba(110, 44, 244, 0.22);
+}
+
+.plic-progress-track {
+  width: 100%;
+  height: 10px;
+  border-radius: 999px;
+  background: rgba(250, 248, 244, 0.24);
+  overflow: hidden;
+  margin-top: 14px;
+}
+
+.plic-progress-fill {
+  height: 100%;
+  border-radius: 999px;
+  background: var(--plic-mint);
+  transition: width 0.35s ease;
+}
+
+.plic-card {
+  background: var(--plic-surface);
+  border: 1px solid var(--plic-border);
+  border-radius: 20px;
+  padding: 20px;
+  box-shadow: 0 4px 16px rgba(16, 18, 46, 0.03);
+}
+
+.plic-grid-games {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 14px;
+}
+
+@media (min-width: 640px) {
+  .plic-grid-games {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.plic-btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background: var(--plic-navy);
+  color: #faf8f4;
+  border: none;
+  border-radius: 999px;
+  padding: 12px 22px;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.15s ease, opacity 0.15s ease;
+}
+
+.plic-btn-primary:hover {
+  transform: translateY(-1px);
+  opacity: 0.94;
+}
+
+.plic-btn-purple {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background: var(--plic-purple);
+  color: #faf8f4;
+  border: none;
+  border-radius: 14px;
+  padding: 12px 20px;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.plic-btn-ghost {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  background: var(--plic-muted-bg);
+  color: var(--plic-navy);
+  border: none;
+  border-radius: 12px;
+  padding: 9px 14px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.plic-matrix-grid {
+  display: grid;
+  gap: 10px;
+  max-width: 320px;
+  margin: 20px auto;
+}
+
+.plic-matrix-cell {
+  aspect-ratio: 1;
+  border-radius: 14px;
+  border: 2px solid transparent;
+  background: rgba(110, 44, 244, 0.1);
+  cursor: pointer;
+  transition: transform 0.12s ease, background 0.15s ease, border-color 0.15s ease;
+}
+
+.plic-matrix-cell:active {
+  transform: scale(0.95);
+}
+
+.plic-matrix-cell.lit {
+  background: var(--plic-purple);
+  box-shadow: 0 6px 18px rgba(110, 44, 244, 0.35);
+}
+
+.plic-matrix-cell.correct {
+  background: var(--plic-mint);
+  border-color: #12b886;
+}
+
+.plic-matrix-cell.wrong {
+  background: var(--plic-orange);
+}
+
+.plic-keypad {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  max-width: 280px;
+  margin: 16px auto 0;
+}
+
+.plic-key {
+  height: 52px;
+  border-radius: 14px;
+  border: 1px solid var(--plic-border);
+  background: var(--plic-surface);
+  color: var(--plic-navy);
+  font-size: 20px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.plic-key:active {
+  background: var(--plic-purple-soft);
+  color: var(--plic-purple);
+}
