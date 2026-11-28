@@ -2,8 +2,8 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Plic — Dê um estalo no seu foco",
-  description: "Academia diária para o cérebro em 5 minutos. Neurociência real, treinos gamificados de memória, foco e raciocínio. Comece grátis.",
+  title: "Plic — Dê um estalo no seu foco e na sua memória",
+  description: "Transforme o que você estuda em memória de longo prazo com Repetição Espaçada (SM-2), Active Recall, blocos de foco profundo e treinos gamificados em 5 minutos por dia.",
   icons: {
     icon: [
       { url: "https://framerusercontent.com/sites/icons/default-favicon-light.v1.png", media: "(prefers-color-scheme: light)" },
